@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="all" />
+    <title>Політика приватності — EGT Trade Hub</title>
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, "Segoe UI", system-ui, Roboto, sans-serif;
+        line-height: 1.6;
+        color: #1a2733;
+        background: #f5f8fa;
+      }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 80px; }
+      header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+      .badge {
+        width: 52px; height: 52px; border-radius: 13px; flex: 0 0 auto;
+        background: linear-gradient(135deg, #28e0b8, #0a7c6a);
+        display: flex; align-items: center; justify-content: center;
+      }
+      h1 { font-size: 30px; margin: 0; letter-spacing: -0.4px; }
+      .updated { color: #6b7a87; font-size: 14px; margin: 4px 0 28px; }
+      h2 { font-size: 19px; margin: 32px 0 10px; color: #0a7c6a; }
+      p { margin: 10px 0; }
+      ul { margin: 10px 0; padding-left: 22px; }
+      li { margin: 6px 0; }
+      code { background: #e7eef1; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+      a { color: #0a7c6a; }
+      footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid #dde6ea; color: #6b7a87; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="badge">
+          <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
+            <rect x="20.5" y="56" width="13" height="16" rx="2.5" fill="#fff" />
+            <rect x="38" y="46" width="13" height="26" rx="2.5" fill="#fff" />
+            <rect x="55.5" y="36" width="13" height="36" rx="2.5" fill="#fff" />
+            <line x1="56" y1="35.5" x2="77.5" y2="23.5" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+            <polygon points="82,20.5 69,25 77.5,34.5" fill="#fff" />
+          </svg>
+        </span>
+        <h1>Політика приватності — EGT Trade Hub</h1>
+      </header>
+      <p class="updated">Оновлено: 14 червня 2026</p>
+
+      <p>
+        EGT Trade Hub — це розширення Chrome з інструментами для торгів електроенергією
+        та газом на майданчиках EGT (OREE IDM, UEEX). Документ описує, які дані обробляє
+        розширення.
+      </p>
+
+      <h2>Які дані обробляються</h2>
+      <ul>
+        <li><strong>Дані авторизації</strong> — під час входу логін/облікові дані
+          надсилаються на бекенд кабінету EGT
+          (<code>https://office.myenergy.pp.ua/api</code>) для отримання сесії та профілю.</li>
+        <li><strong>Вміст сторінок торгів</strong> — на сайтах майданчиків
+          (<code>scmo.oree.com.ua</code>, <code>epbets.ueex.com.ua</code>,
+          <code>etp.ueex.com.ua</code>) розширення зчитує дані ставок/лотів для
+          моніторингу та сповіщень.</li>
+        <li><strong>Налаштування та стан моніторингу</strong> — зберігаються
+          <strong>локально</strong> у сховищі браузера (<code>chrome.storage</code>) і не
+          залишають пристрій, окрім випадку нижче.</li>
+      </ul>
+
+      <h2>Куди передаються дані</h2>
+      <p>Дані передаються виключно на інфраструктуру EGT:</p>
+      <ul>
+        <li>авторизація — <code>office.myenergy.pp.ua</code>;</li>
+        <li>моніторинг UEEX — на налаштовуваний користувачем backend.</li>
+      </ul>
+      <p>
+        Розширення <strong>не</strong> передає дані стороннім сервісам, <strong>не</strong>
+        містить аналітики чи рекламних трекерів, <strong>не</strong> продає та
+        <strong>не</strong> передає дані третім особам.
+      </p>
+
+      <h2>Зберігання</h2>
+      <p>
+        Налаштування та стан зберігаються локально в браузері і видаляються разом з
+        видаленням розширення або очищенням даних браузера.
+      </p>
+
+      <h2>Дозволи</h2>
+      <p>
+        Розширення запитує лише дозволи, потрібні для роботи на сайтах майданчиків EGT
+        (сховище, сповіщення, alarms, доступ до вкладок цих доменів). Воно не має доступу
+        до інших сайтів.
+      </p>
+
+      <h2>Контакти</h2>
+      <p>Питання щодо приватності: <a href="mailto:andrey.stankeev@gmail.com">andrey.stankeev@gmail.com</a></p>
+
+      <footer>EGT Trade Hub · Chrome Extension</footer>
+    </div>
+  </body>
+</html>
