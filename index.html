@@ -47,7 +47,7 @@
         </span>
         <h1>Політика приватності — EGT Trade Hub</h1>
       </header>
-      <p class="updated">Оновлено: 28 грудня 2026</p>
+      <p class="updated">Оновлено: 29 грудня 2026</p>
 
       <p>
         EGT Trade Hub — це розширення Chrome з інструментами для торгів електроенергією
@@ -63,8 +63,9 @@
           (<code>https://office.myenergy.pp.ua</code> або
           <code>https://office.egt-trading.com.ua</code>). Розширення зчитує з неї токен
           сесії, зберігає його <strong>локально</strong> (<code>chrome.storage.local</code>)
-          і надсилає лише на бекенд тієї ж платформи, щоб перевірити сесію та отримати
-          профіль. Кнопка «Вийти» видаляє токен.</li>
+          і надсилає на бекенд тієї ж платформи, щоб перевірити сесію та отримати профіль,
+          а під час моніторингу UEEX — ще й на бекенд моніторингу EGT, щоб він упізнав
+          користувача. Кнопка «Вийти» видаляє токен.</li>
         <li><strong>Вміст сторінок торгів</strong> — на сайтах майданчиків
           (<code>scmo.oree.com.ua</code>, <code>epbets.ueex.com.ua</code>,
           <code>etp.ueex.com.ua</code>) розширення зчитує дані ставок/лотів для
@@ -132,7 +133,7 @@
       <p>Дані передаються виключно на інфраструктуру EGT:</p>
       <ul>
         <li>авторизація — <code>office.myenergy.pp.ua</code>, <code>office.egt-trading.com.ua</code>;</li>
-        <li>моніторинг UEEX — на налаштовуваний користувачем backend.</li>
+        <li>моніторинг UEEX — <code>https://office.myenergy.pp.ua/ueex-monitor</code>, лише захищеним з'єднанням.</li>
       </ul>
       <p>
         Розширення <strong>не</strong> передає дані стороннім сервісам, <strong>не</strong>
